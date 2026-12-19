@@ -144,7 +144,7 @@ tasks.register('fetchNatives') {
 
 //Hook up jnigen tasks to fetch natives task.
 //Once natives have been unzipped, jnigen can package these up into jars
-//The game modules (and gdx-tools) then depend on them via the natives.* ext maps
+//The game modules then depend on them via the natives.* ext maps
 //in gradle/dependencies.gradle
 project.afterEvaluate {
 	subprojects {

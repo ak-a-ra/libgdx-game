@@ -97,9 +97,7 @@ tasks.register('copyAndroidNatives') {
 		].each { arch ->
 			[
 				project(":gdx"),
-				project(":extensions:gdx-bullet"),
-				project(":extensions:gdx-box2d-parent:gdx-box2d"),
-				project(":extensions:gdx-freetype")
+				project(":extensions:gdx-box2d-parent:gdx-box2d")
 			].each { p ->
 				// Prebuilt natives unzipped by ./gradlew fetchNatives live under
 				// build/jnigen/libs/android32/<arch>; natives built from source on

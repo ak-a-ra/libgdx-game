@@ -26,7 +26,7 @@ dependencies {
 	implementation project(":game:core")
 	implementation project(":backends:gdx-backend-lwjgl3")
 	implementation project(":extensions:gdx-lwjgl3-angle")
-	// Prebuilt desktop natives (gdx, box2d, bullet, freetype), packaged by the
+	// Prebuilt desktop natives (gdx, box2d), packaged by the
 	// jnigen tasks from the natives downloaded via ./gradlew fetchNatives
 	implementation natives.desktop
 }
