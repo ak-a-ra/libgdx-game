@@ -1,0 +1,6 @@
+{
+  "name": "libGDX Game",
+  "description": "libGDX Android game template migrated from ak-a-ra/libgdx-game (uses Maven Central libGDX 1.14.2 because the monorepo import truncated at 1,000 files before game/, gdx/, and settings.gradle).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
